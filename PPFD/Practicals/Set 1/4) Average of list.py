@@ -1,5 +1,6 @@
-len = int(input("Enter number of elements in the list: "))
-nos = [] print("Enter the elements: ")
+len = int(input("Enter number of elements: "))
+nos = []
+print("Enter the elements: ")
 for i in range(len):
     num = float(input("Element: "))
     nos.append(num)
