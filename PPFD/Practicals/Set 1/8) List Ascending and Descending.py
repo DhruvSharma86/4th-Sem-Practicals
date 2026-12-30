@@ -1,11 +1,10 @@
-import random
-n = int(input('Enter a value: '))
-l = []
-while n > 0:
-    l.append(random.randint(-n*n*n, n*n*n))
-    n -= 1
-print(f"Original List :\n {l}")
-l.sort()
-print(f"Sorted Ascending List :\n{l}")
-l.sort(reverse = True)
-print(f"Sorted Decending List :\n{l}")
+n = 5 
+lst = [] 
+for _ in range(n): 
+num = int(input("Enter a number: ")) 
+lst.append(num) 
+print(f"Original list: {lst}") 
+lst.sort() 
+print(f"Sorted list in ascending order: {lst}") 
+lst.sort(reverse=True) 
+print(f"Sorted list in descending order: {lst}") 
